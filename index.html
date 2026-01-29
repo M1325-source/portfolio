@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manisha Priya - Interactive 3D Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div id="loading-screen">
+        <div class="loader">
+            <div class="loader-ring"></div>
+            <div class="loader-text">Loading Portfolio...</div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-brand">Manisha Priya</div>
+        <div class="nav-links">
+            <a href="#home" class="nav-link active">Home</a>
+            <a href="#about" class="nav-link">About</a>
+            <a href="#projects" class="nav-link">Projects</a>
+            <a href="#skills" class="nav-link">Skills</a>
+            <a href="#achievements" class="nav-link">Achievements</a>
+            <a href="#contact" class="nav-link">Contact</a>
+        </div>
+        <div class="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </nav>
+
+    <!-- 3D Canvas Background -->
+    <canvas id="bg-canvas"></canvas>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="section hero-section">
+            <div class="hero-content">
+                <div class="hero-subtitle">Hi, I'm</div>
+                <h1 class="hero-title">
+                    <span class="gradient-text">Manisha Priya</span>
+                </h1>
+                <div class="hero-roles">
+                    <span class="role-text"></span>
+                    <span class="cursor">|</span>
+                </div>
+                <p class="hero-description">
+                    AI/ML Engineer & Full-Stack Developer specializing in intelligent systems, 
+                    cloud architecture, and cutting-edge automation solutions
+                </p>
+                <div class="hero-cta">
+                    <a href="#projects" class="btn btn-primary">View My Work</a>
+                    <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+                </div>
+                <div class="hero-socials">
+                    <a href="https://linkedin.com/in/manishapriya" target="_blank" class="social-link">
+                        <i class="fab fa-linkedin"></i>
+                    </a>
+                    <a href="https://github.com/M1325-source" target="_blank" class="social-link">
+                        <i class="fab fa-github"></i>
+                    </a>
+                    <a href="mailto:manishapriya1325@gmail.com" class="social-link">
+                        <i class="fas fa-envelope"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="scroll-indicator">
+                <div class="mouse">
+                    <div class="wheel"></div>
+                </div>
+                <div class="scroll-text">Scroll Down</div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="section about-section">
+            <div class="container">
+                <h2 class="section-title">About Me</h2>
+                <div class="about-content">
+                    <div class="about-card">
+                        <div class="card-icon">🎓</div>
+                        <h3>Education</h3>
+                        <p><strong>B.Tech in Computer Science</strong></p>
+                        <p>Lovely Professional University</p>
+                        <p>CGPA: 7.5/10.0</p>
+                        <p class="highlight">Top 11% in CSE Department</p>
+                    </div>
+                    <div class="about-card">
+                        <div class="card-icon">💼</div>
+                        <h3>Experience</h3>
+                        <p><strong>Advanced Software Engineering</strong></p>
+                        <p>Walmart USA - Forage Certificate</p>
+                        <p>• Optimized algorithms (30% latency reduction)</p>
+                        <p>• Database schema design & UML architecture</p>
+                    </div>
+                    <div class="about-card">
+                        <div class="card-icon">🚀</div>
+                        <h3>Expertise</h3>
+                        <p>AI/ML Engineering</p>
+                        <p>Full-Stack Development</p>
+                        <p>Cloud Architecture (AWS, Azure)</p>
+                        <p>DevOps & CI/CD Automation</p>
+                    </div>
+                </div>
+                <div class="coursework">
+                    <h3>Relevant Coursework</h3>
+                    <div class="course-tags">
+                        <span class="tag">Machine Learning</span>
+                        <span class="tag">Deep Learning</span>
+                        <span class="tag">NLP</span>
+                        <span class="tag">Computer Vision</span>
+                        <span class="tag">Data Structures & Algorithms</span>
+                        <span class="tag">DBMS</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="section projects-section">
+            <div class="container">
+                <h2 class="section-title">Featured Projects</h2>
+                <div class="projects-grid">
+                    <!-- Project 1 -->
+                    <div class="project-card" data-tilt>
+                        <div class="project-header">
+                            <div class="project-icon">🤖</div>
+                            <div class="project-links">
+                                <a href="#" class="project-link"><i class="fab fa-github"></i></a>
+                                <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i></a>
+                            </div>
+                        </div>
+                        <h3>Intelligent Compliance Assistant</h3>
+                        <p>AI-powered compliance automation platform using Python, Spring Boot, React, PostgreSQL, and Docker</p>
+                        <div class="project-stats">
+                            <div class="stat">
+                                <span class="stat-value">40%</span>
+                                <span class="stat-label">Efficiency Gain</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-value">Microservice</span>
+                                <span class="stat-label">Architecture</span>
+                            </div>
+                        </div>
+                        <div class="project-tech">
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">Spring Boot</span>
+                            <span class="tech-tag">PostgreSQL</span>
+                            <span class="tech-tag">MongoDB</span>
+                            <span class="tech-tag">Docker</span>
+                        </div>
+                    </div>
+
+                    <!-- Project 2 -->
+                    <div class="project-card" data-tilt>
+                        <div class="project-header">
+                            <div class="project-icon">🏥</div>
+                            <div class="project-links">
+                                <a href="#" class="project-link"><i class="fab fa-github"></i></a>
+                                <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i></a>
+                            </div>
+                        </div>
+                        <h3>Health Risk Predictor</h3>
+                        <p>Backend prediction services using FastAPI, Spring Boot, and ML models for health risk assessment</p>
+                        <div class="project-stats">
+                            <div class="stat">
+                                <span class="stat-value">50%</span>
+                                <span class="stat-label">Faster Inference</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-value">REST APIs</span>
+                                <span class="stat-label">Integration</span>
+                            </div>
+                        </div>
+                        <div class="project-tech">
+                            <span class="tech-tag">FastAPI</span>
+                            <span class="tech-tag">Spring Boot</span>
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">Docker</span>
+                            <span class="tech-tag">Maven</span>
+                        </div>
+                    </div>
+
+                    <!-- Project 3 -->
+                    <div class="project-card" data-tilt>
+                        <div class="project-header">
+                            <div class="project-icon">⚙️</div>
+                            <div class="project-links">
+                                <a href="#" class="project-link"><i class="fab fa-github"></i></a>
+                                <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i></a>
+                            </div>
+                        </div>
+                        <h3>Self-Healing DevOps Agent</h3>
+                        <p>Production-grade AI automation platform with GPT-4 integration for autonomous CI/CD failure detection</p>
+                        <div class="project-stats">
+                            <div class="stat">
+                                <span class="stat-value">85%</span>
+                                <span class="stat-label">Reliability Boost</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-value">Real-time</span>
+                                <span class="stat-label">Monitoring</span>
+                            </div>
+                        </div>
+                        <div class="project-tech">
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">GPT-4</span>
+                            <span class="tech-tag">Streamlit</span>
+                            <span class="tech-tag">GitHub Actions</span>
+                            <span class="tech-tag">REST APIs</span>
+                        </div>
+                    </div>
+
+                    <!-- Project 4 -->
+                    <div class="project-card" data-tilt>
+                        <div class="project-header">
+                            <div class="project-icon">👁️</div>
+                            <div class="project-links">
+                                <a href="#" class="project-link"><i class="fab fa-github"></i></a>
+                                <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i></a>
+                            </div>
+                        </div>
+                        <h3>Vision Voice - AI Accessibility</h3>
+                        <p>Cloud-native solution with multi-language text-to-speech for visually impaired users using Azure</p>
+                        <div class="project-stats">
+                            <div class="stat">
+                                <span class="stat-value">2K+</span>
+                                <span class="stat-label">Documents</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-value">80%</span>
+                                <span class="stat-label">Engagement ↑</span>
+                            </div>
+                        </div>
+                        <div class="project-tech">
+                            <span class="tech-tag">Flask</span>
+                            <span class="tech-tag">Azure</span>
+                            <span class="tech-tag">Tesseract OCR</span>
+                            <span class="tech-tag">GTTS</span>
+                        </div>
+                    </div>
+
+                    <!-- Project 5 -->
+                    <div class="project-card" data-tilt>
+                        <div class="project-header">
+                            <div class="project-icon">📹</div>
+                            <div class="project-links">
+                                <a href="#" class="project-link"><i class="fab fa-github"></i></a>
+                                <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i></a>
+                            </div>
+                        </div>
+                        <h3>Smart Surveillance System</h3>
+                        <p>Intelligent monitoring with real-time facial recognition and sentiment analysis using deep learning</p>
+                        <div class="project-stats">
+                            <div class="stat">
+                                <span class="stat-value">60%</span>
+                                <span class="stat-label">Efficiency ↑</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-value">50%</span>
+                                <span class="stat-label">Faster Retrieval</span>
+                            </div>
+                        </div>
+                        <div class="project-tech">
+                            <span class="tech-tag">React</span>
+                            <span class="tech-tag">TypeScript</span>
+                            <span class="tech-tag">Firebase</span>
+                            <span class="tech-tag">TailwindCSS</span>
+                            <span class="tech-tag">Docker</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="section skills-section">
+            <div class="container">
+                <h2 class="section-title">Technical Skills</h2>
+                <div class="skills-grid">
+                    <div class="skill-category">
+                        <h3>Programming Languages</h3>
+                        <div class="skills-list">
+                            <div class="skill-item">
+                                <span class="skill-name">Python</span>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" data-progress="95"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <span class="skill-name">Java</span>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" data-progress="85"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <span class="skill-name">JavaScript/TypeScript</span>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" data-progress="90"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <span class="skill-name">C++</span>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" data-progress="80"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <span class="skill-name">SQL</span>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" data-progress="85"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="skill-category">
+                        <h3>Frameworks & Tools</h3>
+                        <div class="skill-badges">
+                            <span class="skill-badge">Spring Boot</span>
+                            <span class="skill-badge">FastAPI</span>
+                            <span class="skill-badge">Flask</span>
+                            <span class="skill-badge">React</span>
+                            <span class="skill-badge">TensorFlow</span>
+                            <span class="skill-badge">PyTorch</span>
+                            <span class="skill-badge">LangChain</span>
+                            <span class="skill-badge">Keras</span>
+                            <span class="skill-badge">NLTK</span>
+                        </div>
+                    </div>
+
+                    <div class="skill-category">
+                        <h3>AI/ML Expertise</h3>
+                        <div class="skill-badges">
+                            <span class="skill-badge">Supervised Learning</span>
+                            <span class="skill-badge">Unsupervised Learning</span>
+                            <span class="skill-badge">Deep Learning</span>
+                            <span class="skill-badge">NLP</span>
+                            <span class="skill-badge">Computer Vision</span>
+                            <span class="skill-badge">Generative AI</span>
+                            <span class="skill-badge">RAG</span>
+                            <span class="skill-badge">Model Training</span>
+                        </div>
+                    </div>
+
+                    <div class="skill-category">
+                        <h3>Cloud & DevOps</h3>
+                        <div class="skill-badges">
+                            <span class="skill-badge">AWS (EC2, Lambda, S3)</span>
+                            <span class="skill-badge">Azure</span>
+                            <span class="skill-badge">Google Cloud</span>
+                            <span class="skill-badge">Docker</span>
+                            <span class="skill-badge">Kubernetes</span>
+                            <span class="skill-badge">GitHub Actions</span>
+                            <span class="skill-badge">CI/CD</span>
+                        </div>
+                    </div>
+
+                    <div class="skill-category">
+                        <h3>Databases</h3>
+                        <div class="skill-badges">
+                            <span class="skill-badge">PostgreSQL</span>
+                            <span class="skill-badge">MongoDB</span>
+                            <span class="skill-badge">Firebase</span>
+                            <span class="skill-badge">Firestore</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Achievements Section -->
+        <section id="achievements" class="section achievements-section">
+            <div class="container">
+                <h2 class="section-title">Achievements & Recognition</h2>
+                <div class="achievements-grid">
+                    <div class="achievement-card">
+                        <div class="achievement-icon">🏆</div>
+                        <h3>Google Nibbler's Project</h3>
+                        <p>Awarded ₹15,000 prize for AI workflow automation excellence</p>
+                    </div>
+                    <div class="achievement-card">
+                        <div class="achievement-icon">🤖</div>
+                        <h3>Flipkart Grid 6.0</h3>
+                        <p>National Semi-Finalist in Robotics Challenge among thousands nationwide</p>
+                    </div>
+                    <div class="achievement-card">
+                        <div class="achievement-icon">💡</div>
+                        <h3>Google Girls Hackathon 2025</h3>
+                        <p>Advanced to Round 2 with innovative "Tax Assistant AI" solution</p>
+                    </div>
+                    <div class="achievement-card">
+                        <div class="achievement-icon">🇮🇳</div>
+                        <h3>Smart India Hackathon</h3>
+                        <p>Selected participant delivering innovative tech solutions</p>
+                    </div>
+                    <div class="achievement-card">
+                        <div class="achievement-icon">📚</div>
+                        <h3>Amazon ML Summer School</h3>
+                        <p>Accepted into competitive program for advanced ML algorithms</p>
+                    </div>
+                    <div class="achievement-card">
+                        <div class="achievement-icon">💻</div>
+                        <h3>Competitive Programming</h3>
+                        <p>Solved 200+ problems across LeetCode, GeeksforGeeks, and HackerRank</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section contact-section">
+            <div class="container">
+                <h2 class="section-title">Get In Touch</h2>
+                <div class="contact-content">
+                    <div class="contact-info">
+                        <h3>Let's Connect!</h3>
+                        <p>I'm always open to discussing new projects, creative ideas, or opportunities to be part of your vision.</p>
+                        <div class="contact-details">
+                            <div class="contact-item">
+                                <i class="fas fa-envelope"></i>
+                                <a href="mailto:manishapriya1325@gmail.com">manishapriya1325@gmail.com</a>
+                            </div>
+                            <div class="contact-item">
+                                <i class="fas fa-phone"></i>
+                                <a href="tel:+917986629497">+91-7986629497</a>
+                            </div>
+                            <div class="contact-item">
+                                <i class="fab fa-linkedin"></i>
+                                <a href="https://linkedin.com/in/manishapriya" target="_blank">linkedin.com/in/manishapriya</a>
+                            </div>
+                            <div class="contact-item">
+                                <i class="fab fa-github"></i>
+                                <a href="https://github.com/M1325-source" target="_blank">github.com/M1325-source</a>
+                            </div>
+                        </div>
+                    </div>
+                    <form class="contact-form" id="contact-form">
+                        <div class="form-group">
+                            <input type="text" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" placeholder="Subject" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea placeholder="Your Message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2026 Manisha Priya. All rights reserved.</p>
+        <p>Built with passion and Three.js</p>
+    </footer>
+
+    <!-- Font Awesome -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/js/all.min.js"></script>
+    <!-- Three.js -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <!-- Custom Script -->
+    <script src="script.js"></script>
+</body>
+</html>
